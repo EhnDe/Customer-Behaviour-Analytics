@@ -183,73 +183,151 @@ Visualization & Dashboard Development (Power BI)
      ↓
 Business Insights & Recommendations
 ```
+# Customer Shopping Behavior Analysis — Key Findings
 
-Customer Shopping Behavior Analysis — Key Findings
-Q1. Top 5 Products by Average Review Rating
+This analysis explores customer purchasing patterns, product performance, shipping preferences, discount usage, customer loyalty, subscription behavior, and revenue contribution across different customer segments.
 
-The analysis shows that Gloves received the highest average customer rating at 3.86, followed by Sandals (3.84), Boots (3.82), Hat (3.80), and Skirt (3.78).
+---
 
-This indicates that these products generally received positive customer feedback, with Gloves standing out as the highest-rated product among the items analyzed. These products could be further investigated to understand the factors contributing to their stronger customer satisfaction.
+## Q3. Top 5 Products by Average Review Rating
 
-Q2. Average Purchase Amount by Shipping Type
+### Finding
 
-Customers who selected Express Shipping spent more on average ($60.48) compared with customers who selected Standard Shipping ($58.46).
+**Gloves** received the highest average review rating at **3.86**, followed by Sandals (3.84), Boots (3.82), Hat (3.80), and Skirt (3.78).
 
-The $2.02 difference suggests that customers choosing Express Shipping tend to have slightly higher-value purchases. This could indicate that customers making larger or more time-sensitive purchases may be more willing to select expedited shipping.
+### Business Insight
 
-Q3. Subscriber vs. Non-Subscriber Spending
+The consistently strong ratings indicate positive customer satisfaction across these top-performing products. **Gloves, in particular, stand out as the highest-rated product** and could be further analyzed to identify the factors contributing to stronger customer satisfaction.
 
-The analysis shows that subscribers do not spend more on average than non-subscribers. Subscribers had an average purchase amount of $59.49, compared with $59.87 for non-subscribers.
+---
 
-However, non-subscribers generated significantly more total revenue ($170,436) than subscribers ($62,645). This difference is primarily associated with the much larger number of non-subscribers in the dataset.
+## Q4. Average Purchase Amount by Shipping Type
 
-Business insight: Subscription membership does not appear to be associated with higher individual spending in this dataset. The business could investigate whether subscription benefits, discounts, or other incentives could encourage more customers to subscribe.
+### Finding
 
-Q4. Products with the Highest Discount Usage
+Customers who selected **Express Shipping** had an average purchase amount of **$60.48**, compared with **$58.46** for Standard Shipping customers.
 
-Hats had the highest discount rate at 50%, meaning half of the recorded Hat purchases were made with a discount. Sneakers followed at 49.66%, while Coats, Sweaters, and Pants also had discount rates above 47%.
+This represents a difference of **$2.02 per purchase**.
 
-This suggests that discounts are heavily used across these products. The business could evaluate whether these discounts are effectively increasing sales volume and revenue or simply reducing profit margins.
+### Business Insight
 
-Q5. Customer Segmentation
+Customers choosing Express Shipping tend to have slightly higher-value purchases. This may indicate that customers making larger or more time-sensitive purchases are more likely to select expedited delivery.
 
-The customer base is heavily concentrated in the Loyal customer segment, with 3,116 customers. This is followed by 701 Returning customers and only 83 New customers.
+---
 
-This indicates a strong presence of customers with established purchasing histories. The relatively small number of New customers may suggest an opportunity to focus more heavily on customer acquisition and converting first-time buyers into returning customers.
+## Q5. Subscriber vs. Non-Subscriber Spending
 
-Q6. Top Products Within Each Category
+### Finding
 
-The analysis identified the three most frequently purchased products within each product category.
+Subscribers had an average purchase amount of **$59.49**, while non-subscribers averaged **$59.87**.
 
-Jewelry was the leading product in Accessories with 171 orders, while Blouse and Pants tied for the top position in Clothing with 171 orders each. In Footwear, Sandals led with 160 orders, while Jacket was the most purchased product in Outerwear with 163 orders.
+Despite having a similar average spend, non-subscribers generated significantly higher total revenue (**$170,436**) compared with subscribers (**$62,645**), largely because there were substantially more non-subscribers in the dataset.
 
-These products represent strong performers within their respective categories and could be prioritized for inventory planning, promotions, and merchandising strategies.
+### Business Insight
 
-Q7. Repeat Buyers and Subscription Status
+Subscription membership does **not appear to increase average customer spending** in this dataset. This presents an opportunity to evaluate subscription benefits and develop stronger incentives to encourage customers to subscribe.
 
-Among customers with more than five previous purchases, 958 were subscribers while 2,518 were non-subscribers.
+---
 
-This shows that a large proportion of repeat customers have not subscribed despite having a strong purchasing history.
+## Q6. Products with the Highest Discount Usage
 
-Business insight: Repeat purchasing does not necessarily translate into subscription adoption. This presents an opportunity to target frequent buyers with personalized subscription offers, loyalty benefits, or exclusive incentives.
+### Finding
 
-Q8. Revenue Contribution by Age Group
+**Hats had the highest discount rate at 50.00%**, followed by Sneakers (49.66%), Coat (49.07%), Sweater (48.17%), and Pants (47.37%).
 
-Young Adults generated the highest total revenue at $62,143, followed by Middle-age customers at $59,197, Adults at $55,978, and Seniors at $55,763.
+### Business Insight
 
-Although Young Adults generated the most revenue, the difference between the age groups is relatively small. This suggests that revenue is fairly well distributed across the customer age groups rather than being concentrated in a single demographic.
+Discounts are heavily utilized across these products. The business should evaluate whether these promotions are generating sufficient additional sales to justify the potential reduction in profit margins.
 
-Business insight: The company can maintain a broad age-based marketing strategy while giving additional attention to Young Adults because they currently represent the highest revenue-generating segment.
+---
 
-## Overall Business Insights
+## Q7. Customer Segmentation Based on Previous Purchases
 
-The analysis reveals several important patterns in customer shopping behavior:
+### Finding
 
-Customer loyalty is strong, with Loyal customers representing the largest segment.
-Subscription membership does not currently translate into higher average spending.
-Repeat buyers present a significant opportunity for subscription conversion.
-Express Shipping customers have slightly higher average purchase values.
-Certain products consistently perform well, particularly Gloves, Jewelry, Sandals, and Jacket.
-Discounting is highly prevalent for products such as Hats, Sneakers, and Coats.
-Young Adults are the highest-revenue age group, although revenue is relatively balanced across all age groups.
-Overall, the findings highlight opportunities to improve customer acquisition, subscription conversion, targeted promotions, inventory planning, and customer retention strategies.
+The customer base consists of:
+
+* **Loyal Customers:** 3,116
+* **Returning Customers:** 701
+* **New Customers:** 83
+
+Loyal customers represent by far the largest segment of the customer base.
+
+### Business Insight
+
+The high proportion of loyal customers suggests strong customer retention and repeat purchasing behavior. However, the relatively small number of new customers highlights a potential opportunity to strengthen **customer acquisition and first-time buyer conversion strategies**.
+
+---
+
+## Q8. Top Products Within Each Category
+
+### Finding
+
+The analysis identified the top three products by order volume within each category.
+
+| Category    | Top Product | Orders |
+| ----------- | ----------- | -----: |
+| Accessories | Jewelry     |    171 |
+| Clothing    | Blouse      |    171 |
+| Footwear    | Sandals     |    160 |
+| Outerwear   | Jacket      |    163 |
+
+Jewelry led Accessories, while Blouse and Pants tied for the highest number of orders within Clothing.
+
+### Business Insight
+
+These products represent strong performers within their respective categories and could be prioritized for **inventory planning, merchandising, promotional campaigns, and product placement**.
+
+---
+
+## Q9. Repeat Buyers and Subscription Status
+
+### Finding
+
+Among customers with **more than five previous purchases**:
+
+* **Subscribers:** 958
+* **Non-Subscribers:** 2,518
+
+Non-subscribers significantly outnumber subscribers among repeat buyers.
+
+### Business Insight
+
+A strong purchasing history does not necessarily translate into subscription adoption. This represents a significant opportunity to target frequent customers with **personalized subscription offers, loyalty rewards, and exclusive benefits**.
+
+---
+
+## Q10. Revenue Contribution by Age Group
+
+### Finding
+
+| Rank | Age Group   | Total Revenue |
+| ---: | ----------- | ------------: |
+|    1 | Young Adult |       $62,143 |
+|    2 | Middle-age  |       $59,197 |
+|    3 | Adult       |       $55,978 |
+|    4 | Senior      |       $55,763 |
+
+Young Adults generated the highest total revenue, while Seniors generated the lowest.
+
+### Business Insight
+
+Revenue is relatively evenly distributed across the age groups, indicating that the business has a broad customer base. **Young Adults represent the strongest revenue-generating segment** and may warrant additional targeted marketing attention.
+
+---
+
+# Overall Business Insights
+
+The analysis highlights several key opportunities and patterns within the customer base:
+
+* **Strong customer loyalty:** Loyal customers make up the largest customer segment.
+* **Subscription opportunity:** Subscribers do not currently demonstrate higher average spending than non-subscribers.
+* **Repeat-buyer conversion:** A significant number of frequent buyers remain non-subscribers, creating an opportunity for targeted subscription campaigns.
+* **Product performance:** Gloves achieved the highest average review rating, while products such as Jewelry, Sandals, and Jacket demonstrated strong purchase volumes within their categories.
+* **Discount strategy:** Several products have discount rates approaching 50%, making discount effectiveness an important area for further analysis.
+* **Shipping behavior:** Express Shipping customers have a slightly higher average purchase value than Standard Shipping customers.
+* **Revenue by age:** Young Adults generate the highest revenue, although revenue remains relatively balanced across age groups.
+
+### Conclusion
+
+Overall, the analysis demonstrates that customer loyalty is strong, but there are opportunities to improve **subscription adoption, customer acquisition, discount effectiveness, and targeted marketing**. The findings can support data-driven decisions around customer retention, promotional strategy, inventory planning, and revenue growth.
