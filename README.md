@@ -183,13 +183,13 @@ Visualization & Dashboard Development (Power BI)
      ↓
 Business Insights & Recommendations
 ```
-# Customer Shopping Behavior Analysis — Key Findings
+# Key Findings
 
 This analysis explores customer purchasing patterns, product performance, shipping preferences, discount usage, customer loyalty, subscription behavior, and revenue contribution across different customer segments.
 
 ---
 
-## Q3. Top 5 Products by Average Review Rating
+## Q1. Top 5 Products by Average Review Rating
 
 ### Finding
 
@@ -201,7 +201,7 @@ The consistently strong ratings indicate positive customer satisfaction across t
 
 ---
 
-## Q4. Average Purchase Amount by Shipping Type
+## Q2. Average Purchase Amount by Shipping Type
 
 ### Finding
 
@@ -215,7 +215,7 @@ Customers choosing Express Shipping tend to have slightly higher-value purchases
 
 ---
 
-## Q5. Subscriber vs. Non-Subscriber Spending
+## Q3. Subscriber vs. Non-Subscriber Spending
 
 ### Finding
 
@@ -229,7 +229,7 @@ Subscription membership does **not appear to increase average customer spending*
 
 ---
 
-## Q6. Products with the Highest Discount Usage
+## Q4. Products with the Highest Discount Usage
 
 ### Finding
 
@@ -241,7 +241,7 @@ Discounts are heavily utilized across these products. The business should evalua
 
 ---
 
-## Q7. Customer Segmentation Based on Previous Purchases
+## Q5. Customer Segmentation Based on Previous Purchases
 
 ### Finding
 
@@ -259,7 +259,7 @@ The high proportion of loyal customers suggests strong customer retention and re
 
 ---
 
-## Q8. Top Products Within Each Category
+## Q6. Top Products Within Each Category
 
 ### Finding
 
@@ -280,7 +280,7 @@ These products represent strong performers within their respective categories an
 
 ---
 
-## Q9. Repeat Buyers and Subscription Status
+## Q7. Repeat Buyers and Subscription Status
 
 ### Finding
 
@@ -297,7 +297,7 @@ A strong purchasing history does not necessarily translate into subscription ado
 
 ---
 
-## Q10. Revenue Contribution by Age Group
+## Q8. Revenue Contribution by Age Group
 
 ### Finding
 
